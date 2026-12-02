@@ -1,0 +1,6 @@
+{
+  "name": "DIB Assurance Hub",
+  "description": "Organizational Information Assurance & Governance Platform for the CYBR201 DIB Money Transfers Case Study.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
